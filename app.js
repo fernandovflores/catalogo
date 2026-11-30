@@ -1,4 +1,4 @@
-import { CONFIG } from './config.js';
+import { CONFIG } from './config.js?v=3';
 import { montarItens, filtrar, ajustarCarrinho, totais, textoTotal, mensagemCarrinho, mensagemAviso, linkZap, maximo, reais, valor, ehLote, comDescontoLote, grupos, minuscula } from './logica.js';
 
 const $ = id => document.getElementById(id);
