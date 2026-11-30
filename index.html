@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kika Cakes | Equipamentos à venda</title>
+<meta name="description" content="Equipamentos, inox e móveis à venda. Monte sua lista e chame no WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#faf5f0">
+<meta property="og:title" content="Kika Cakes | Equipamentos à venda">
+<meta property="og:description" content="Equipamentos, inox e móveis. Veja o que está disponível e chame no WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://fernandovflores.github.io/catalogo/img/previa.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='10' fill='%23b21d4a'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-size='20' fill='%23fff' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700&family=Jost:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div id="pagina">
+  <header>
+    <img src="img/logo.png" alt="Kika Cakes Doceria" width="104" height="105">
+    <div><h1>Equipamentos à venda</h1>
+    <p>Cozinha, inox, móveis e mais</p></div>
+  </header>
+  <ol id="passos" aria-label="Como funciona">
+    <li>Escolha os itens</li>
+    <li>Adicione à sua lista</li>
+    <li>Envie no WhatsApp para negociar</li>
+  </ol>
+  <div class="busca">
+    <label><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+      <input id="busca" type="search" placeholder="Buscar" aria-label="Buscar item" autocomplete="off"></label>
+    <button id="btFiltro" class="quadrado" aria-label="Filtros" aria-expanded="false" aria-controls="filtros"><svg viewBox="0 0 24 24"><circle cx="7" cy="8" r="2.6" class="cheio"/><path d="M13 8h8M3 16h8"/><circle cx="17" cy="16" r="2.6" class="cheio"/></svg></button>
+  </div>
+  <div id="filtros" hidden>
+    <label><input type="checkbox" id="soDisp"> Só disponíveis</label>
+  </div>
+  <section id="retirada" aria-label="Disponibilidade de retirada"></section>
+  <nav id="categorias" aria-label="Categorias"></nav>
+  <p id="aviso" role="status" hidden></p>
+  <main id="lista" aria-live="polite"><p class="vazio">Carregando itens…</p></main>
+  <footer>
+    <strong>Pagamento</strong>
+    <p>Pix ou cartão de crédito. Dependendo do equipamento, dá para parcelar em até 12x. Consulte.</p>
+    <p>A reserva só vale depois de confirmada pelo WhatsApp.</p>
+  </footer>
+</div>
+<button id="barra" hidden></button>
+<dialog id="detalhe" aria-label="Detalhes do item"></dialog>
+<dialog id="carrinho" aria-label="Sua lista"></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>
